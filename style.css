@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #1a1a2e;
+  color: #eaeaea;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#app {
+  text-align: center;
+  padding: 48px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+#heading {
+  font-size: 72px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #ffffff;
+}
+
+#status {
+  font-size: 36px;
+  color: #aaaacc;
+  margin-bottom: 48px;
+}
+
+#content {
+  font-size: 28px;
+  line-height: 1.6;
+}
+
+/* Player list (lobby) */
+.player-list {
+  list-style: none;
+  padding: 0;
+}
+
+.player-list li {
+  font-size: 32px;
+  padding: 12px 0;
+  border-bottom: 1px solid #333355;
+}
+
+/* Error state */
+.error {
+  color: #ff6b6b;
+  font-size: 24px;
+}
+
+/* Timer (listening state) */
+.timer {
+  font-size: 96px;
+  font-weight: 700;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 4px;
+  margin: 24px 0;
+}
+
+/* Answer reveal */
+.answer-reveal {
+  margin-bottom: 40px;
+}
+
+.answer-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #4fc3f7;
+  margin-bottom: 8px;
+}
+
+.answer-artist {
+  font-size: 36px;
+  color: #81d4fa;
+}
+
+/* Correct players */
+.correct-players {
+  margin-bottom: 40px;
+}
+
+.correct-players-label {
+  font-size: 28px;
+  color: #66bb6a;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.correct-players-names {
+  font-size: 28px;
+  color: #a5d6a7;
+}
+
+/* Leaderboard (shared by revealed + finished) */
+.leaderboard {
+  margin-top: 32px;
+}
+
+.leaderboard-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #aaaacc;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.leaderboard-list {
+  list-style: none;
+  padding: 0;
+}
+
+.leaderboard-entry {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  font-size: 32px;
+  padding: 12px 0;
+  border-bottom: 1px solid #333355;
+}
+
+.leaderboard-entry.winner {
+  color: #ffd54f;
+  font-weight: 700;
+  font-size: 36px;
+}
+
+.leaderboard-rank {
+  min-width: 48px;
+  text-align: right;
+  color: #888;
+}
+
+.leaderboard-entry.winner .leaderboard-rank {
+  color: #ffd54f;
+}
+
+.leaderboard-name {
+  flex: 1;
+  text-align: left;
+  max-width: 500px;
+}
+
+.leaderboard-score {
+  min-width: 80px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Game over state */
+.game-over {
+  padding-top: 16px;
+}
